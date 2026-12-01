@@ -1,0 +1,569 @@
+[
+ {
+  "id": "pan-lactal-blanco",
+  "nombre": "Pan lactal blanco",
+  "categoria": "Salados",
+  "presentacion": "450 gr. aprox.",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos",
+   "Sin huevo"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "medialunas-saladas",
+  "nombre": "Medialunas saladas precocidas",
+  "categoria": "Congelados",
+  "presentacion": "6 unidades",
+  "precio": 199,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "galletitas-malteadas-con-semillas",
+  "nombre": "Galletitas malteadas con semillas",
+  "categoria": "Salados",
+  "presentacion": "Paquete 300 gr.",
+  "precio": 199,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "tapas-de-empanadas",
+  "nombre": "Tapas de empanadas",
+  "categoria": "Para cocinar",
+  "presentacion": "12 unidades",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "pizza-con-muzzarella",
+  "nombre": "Pizza con muzzarella",
+  "categoria": "Para cocinar",
+  "presentacion": "28 x 32 cm.",
+  "precio": 476,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "pan-rallado",
+  "nombre": "Pan rallado",
+  "categoria": "Salados",
+  "presentacion": "Paquete 500 gr.",
+  "precio": 160,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "alfajor-banado-chocolate-negro",
+  "nombre": "Alfajor bañado en chocolate negro",
+  "categoria": "Dulces",
+  "presentacion": "1 unidad de 6 cm diámetro",
+  "precio": 45,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "cookies-3-chocolates",
+  "nombre": "Cookies 3 chocolates",
+  "categoria": "Dulces",
+  "presentacion": "Paquete 8 unidades",
+  "precio": 199,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "habanitos",
+  "nombre": "Habanitos",
+  "categoria": "Dulces",
+  "presentacion": "Bandeja 250 gr.",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "bombitas-dulce-de-leche",
+  "nombre": "Bombitas rellenas de dulce de leche",
+  "categoria": "Dulces",
+  "presentacion": "200 gr.",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "rosquitas-de-anis",
+  "nombre": "Rosquitas de anís",
+  "categoria": "Dulces",
+  "presentacion": "250 gr.",
+  "precio": 199,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "bizcochos-rellenos-membrillo",
+  "nombre": "Bizcochos rellenos de membrillo",
+  "categoria": "Congelados",
+  "presentacion": "6 unidades",
+  "precio": 199,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": true
+ },
+ {
+  "id": "alfajor-banado-chocolate-blanco",
+  "nombre": "Alfajor bañado en chocolate blanco",
+  "categoria": "Dulces",
+  "presentacion": "1 unidad de 6 cm diámetro",
+  "precio": 45,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "alfajor-coco-dulce-de-leche",
+  "nombre": "Alfajor de coco y dulce de leche",
+  "categoria": "Dulces",
+  "presentacion": "1 unidad de 6 cm diámetro",
+  "precio": 45,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "alfajor-nieve-de-dulce-de-leche",
+  "nombre": "Alfajor nieve de dulce de leche",
+  "categoria": "Dulces",
+  "presentacion": "1 unidad de 6 cm diámetro",
+  "precio": 45,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "alfajor-nieve-de-membrillo",
+  "nombre": "Alfajor nieve de membrillo",
+  "categoria": "Dulces",
+  "presentacion": "1 unidad de 6 cm diámetro",
+  "precio": 45,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "alfajor-de-maicena-con-dulce-de-leche",
+  "nombre": "Alfajor de maicena con dulce de leche",
+  "categoria": "Dulces",
+  "presentacion": "1 unidad de 7 cm diámetro",
+  "precio": 45,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "alfajor-de-maicena-con-membrillo",
+  "nombre": "Alfajor de maicena con membrillo",
+  "categoria": "Dulces",
+  "presentacion": "1 unidad de 7 cm diámetro",
+  "precio": 45,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "alfajores-sablee-dulce-de-leche",
+  "nombre": "Alfajores sablée de dulce de leche",
+  "categoria": "Dulces",
+  "presentacion": "Tubo x 6 unidades",
+  "precio": 168,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "pan-lactal-con-semillas",
+  "nombre": "Pan lactal con semillas",
+  "categoria": "Salados",
+  "presentacion": "450 gr. aprox.",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos",
+   "Sin huevo"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "pan-de-campo",
+  "nombre": "Pan de campo",
+  "categoria": "Salados",
+  "presentacion": "450 gr. aprox.",
+  "precio": 199,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "pan-baguette",
+  "nombre": "Pan baguette",
+  "categoria": "Salados",
+  "presentacion": "1 unidad x 100 gr.",
+  "precio": 62,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos",
+   "Sin huevo"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "pan-tortuga",
+  "nombre": "Pan tortuga",
+  "categoria": "Salados",
+  "presentacion": "1 unidad x 45 gr.",
+  "precio": 55,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos",
+   "Sin huevo"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "pan-para-refuerzos",
+  "nombre": "Pan para refuerzos",
+  "categoria": "Salados",
+  "presentacion": "1 unidad",
+  "precio": 140,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos",
+   "Sin huevo"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "pan-para-panchos",
+  "nombre": "Pan para panchos",
+  "categoria": "Salados",
+  "presentacion": "2 unidades x 90 gr.",
+  "precio": 104,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos",
+   "Sin huevo"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "raviolones-de-espinaca",
+  "nombre": "Raviolones de espinaca",
+  "categoria": "Para cocinar",
+  "presentacion": "Caja 12 unidades",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "raviolones-de-jamon-y-queso",
+  "nombre": "Raviolones de jamón y queso",
+  "categoria": "Para cocinar",
+  "presentacion": "Caja 12 unidades",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "raviolones-de-espinaca-y-ricotta",
+  "nombre": "Raviolones de espinaca y ricotta",
+  "categoria": "Para cocinar",
+  "presentacion": "Caja 12 unidades",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "raviolones-de-ricotta",
+  "nombre": "Raviolones de ricotta",
+  "categoria": "Para cocinar",
+  "presentacion": "Caja 12 unidades",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "raviolones-solo-jamon",
+  "nombre": "Raviolones solo jamón",
+  "categoria": "Para cocinar",
+  "presentacion": "Caja 12 unidades",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "raviolones-de-osobuco-y-vegetales-asados",
+  "nombre": "Raviolones de osobuco y vegetales asados",
+  "categoria": "Para cocinar",
+  "presentacion": "Caja 12 unidades",
+  "precio": 260,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "milanesas-de-pollo-para-freir",
+  "nombre": "Milanesas de pollo para freír",
+  "categoria": "Congelados",
+  "presentacion": "Bandeja 500 gr. (aclaración de Diego 18/10)",
+  "precio": 420,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "milanesas-de-carne-para-freir",
+  "nombre": "Milanesas de carne para freír",
+  "categoria": "Congelados",
+  "presentacion": "Bandeja 500 gr. (aclaración de Diego 18/10)",
+  "precio": 462,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "milanesas-de-merluza-para-freir",
+  "nombre": "Milanesas de merluza para freír",
+  "categoria": "Congelados",
+  "presentacion": "Bandeja 500 gr. (aclaración de Diego 18/10)",
+  "precio": 462,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "nuggets-de-pollo",
+  "nombre": "Nuggets de pollo",
+  "categoria": "Congelados",
+  "presentacion": "Bandeja 500 g",
+  "precio": 560,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "bunuelos-de-verduras",
+  "nombre": "Buñuelos de verduras",
+  "categoria": "Congelados",
+  "presentacion": "Paquete 300 gr.",
+  "precio": 120,
+  "etiquetas": [
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "tortas-fritas",
+  "nombre": "Tortas fritas",
+  "categoria": "Congelados",
+  "presentacion": "6 unidades",
+  "precio": 154,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "harina-de-arroz",
+  "nombre": "Harina de arroz",
+  "categoria": "Para cocinar sin gluten",
+  "presentacion": "Paquete 1 kilo",
+  "precio": 90,
+  "etiquetas": [
+   "Sin gluten",
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "harina-de-arroz-integral",
+  "nombre": "Harina de arroz integral",
+  "categoria": "Para cocinar sin gluten",
+  "presentacion": "Paquete 1 kilo",
+  "precio": 112,
+  "etiquetas": [
+   "Sin gluten",
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "maicena",
+  "nombre": "Maicena",
+  "categoria": "Para cocinar sin gluten",
+  "presentacion": "Paquete 1 kilo",
+  "precio": 90,
+  "etiquetas": [
+   "Sin gluten",
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "fecula-de-mandioca",
+  "nombre": "Fécula de mandioca",
+  "categoria": "Para cocinar sin gluten",
+  "presentacion": "Paquete 1 kilo",
+  "precio": 129,
+  "etiquetas": [
+   "Sin gluten",
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "polvo-de-hornear",
+  "nombre": "Polvo de hornear",
+  "categoria": "Para cocinar sin gluten",
+  "presentacion": "Paquete 100 gr.",
+  "precio": 49,
+  "etiquetas": [
+   "Sin gluten",
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "goma-guar",
+  "nombre": "Goma guar",
+  "categoria": "Para cocinar sin gluten",
+  "presentacion": "Paquete 100 gr.",
+  "precio": 168,
+  "etiquetas": [
+   "Sin gluten",
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "goma-xantica",
+  "nombre": "Goma xántica",
+  "categoria": "Para cocinar sin gluten",
+  "presentacion": "Paquete 100 gr.",
+  "precio": 126,
+  "etiquetas": [
+   "Sin gluten",
+   "Apto celíacos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "galletitas-malteadas-clasicas",
+  "nombre": "Galletitas malteadas clásicas",
+  "categoria": "Salados",
+  "presentacion": "Paquete 300 gr.",
+  "precio": 199,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "tallarines-al-huevo",
+  "nombre": "Tallarines al huevo",
+  "categoria": "Para cocinar",
+  "presentacion": "Bandeja 500 gr.",
+  "precio": 199,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "tallarines-de-espinaca",
+  "nombre": "Tallarines de espinaca",
+  "categoria": "Para cocinar",
+  "presentacion": "Bandeja 500 gr.",
+  "precio": 199,
+  "etiquetas": [
+   "Apto celíacos",
+   "Sin lácteos"
+  ],
+  "destacado": false
+ },
+ {
+  "id": "levadura-instantanea",
+  "nombre": "Levadura instantánea",
+  "categoria": "Para cocinar sin gluten",
+  "presentacion": "Paquete 100 gr.",
+  "precio": 67,
+  "etiquetas": [
+   "Sin gluten",
+   "Apto celíacos"
+  ],
+  "destacado": false
+ }
+]
